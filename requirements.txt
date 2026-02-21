@@ -1,0 +1,5 @@
+pydantic>=2.0.0
+geoip2>=4.8.0
+user-agents>=2.2.0
+maxminddb-geolite2>=2018.703  # Embedded GeoIP DB fallback (no signup needed)
+pytest>=7.0.0
